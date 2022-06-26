@@ -24,5 +24,29 @@ After installation the Gantry template needs to be customised for the Ramblers t
 3. This will automatically change the colour themes below. 
 4. Click 'Save Styles' button at the top right once complete.
 
+### Assignments
+To ensure your website uses the new template, pages need to be assigned to use it. 
+
+1. Select the Assignments tab at the top of the page. 
+2. On each menu select the 'All' option ensuring all pages are displayed using the new menu. When selected all the appropriate pages will display a green enabled option next to them. 
+3. Once complete select 'Save Assignments at the top'. 
+
+Before clearing caches, ensure the default template is set to the new Gantry 5 one. 
+
+1. Select from the menu Extension > Templates > Styles again
+2. Select the star for 'Default' against the 'Hydrogen - Default' style. 
+3. The star should turn yellow/gold.
+
+### Clear Caches / recompile template - to reset the system
+1. Select from the menu Extension > Templates > Styles again
+2. Select the one titled 'Hydrogen - Default'. This will default to the layout page. 
+3. Select the 'Styles' Tab at the top of the page.
+4. Select the 'Recompile CSS' button. Wait until it has completed.
+5. Select the 'Extras' drop down menu. From that menu select 'Clear Cache'. Wait until complete.
+6. Select the 'Extras' drop down menu. Ensure the option between Development and Production at the top is set to 'Production'.
+7. Select System > Clear Cache from the main menu. 
+8. Select 'Delete All' button on the top left of the display. 
+
+Finally, Load your website and check all is displayed successfully. 
 
  
