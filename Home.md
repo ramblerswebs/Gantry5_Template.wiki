@@ -62,4 +62,9 @@ To ensure the error page has the same look and feel as the rest of the site. Com
 
 Finally, Load your website and check all is displayed successfully. 
 
+### Tidy Up unwanted templates
+The default hydrogen template installation provides one named ‘Hydrogen - Home’. This can be removed as it is not used.
+1. Select from the menu Extension > Templates > Styles again
+2. Select the one titled 'Hydrogen - Home' using the selection box on the left. Then you can chose to delete at the top of the page. 
+
  
