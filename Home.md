@@ -37,6 +37,19 @@ Before clearing caches, ensure the default template is set to the new Gantry 5 o
 2. Select the star for 'Default' against the 'Hydrogen - Default' style. 
 3. The star should turn yellow/gold.
 
+### Template Configuration - Error Page. 
+To ensure the error page has the same look and feel as the rest of the site. Complete the following
+
+1. From the menu select Extensions > Templates > Styles (The screen will display a list of templates two of which will be for Gantry 5). 
+2. Select the one titled 'Hydrogen - Default'. This will default to the layout page. 
+3. On display this will be the ‘Default’ theme as shown in the dropdown at the top left of the page. Change this to ‘Error’.
+4. Select the 'Load' option which will be displayed on the top right
+5. Untick the option at the top to 'Keep current Particles while changing Preset'. This is important as the structure will not change
+6. Select the Ramblers User preset on the left. Once Selected the layout will change to match the Ramblers structure.
+7. Once complete select 'Save Layout' button at the top right. 
+8. Select the Styles ‘Tab’ to move into the Style display.
+9. Select the same style you chose for the main site; followed by the ‘Save Styles’ button on the top right.  
+
 ### Clear Caches / recompile template - to reset the system
 1. Select from the menu Extension > Templates > Styles again
 2. Select the one titled 'Hydrogen - Default'. This will default to the layout page. 
