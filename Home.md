@@ -50,6 +50,28 @@ To ensure the error page has the same look and feel as the rest of the site. Com
 8. Select the Styles ‘Tab’ to move into the Style display.
 9. Select the same style you chose for the main site; followed by the ‘Save Styles’ button on the top right.  
 
+## Menu Icons
+The use of icons on menus has changed between Gantry4 and Gantry5 as we no longer use RokNavMenu. As they will need to be manually replaced using the following steps.
+1. From the menu select Extensions > Templates > Styles (The screen will display a list of templates two of which will be for Gantry 5). 
+2. Select the one titled 'Hydrogen - Default'. This will default to the layout page. 
+3. On the top right select the button entitled 'Menu'. This will show the current configured menu.
+4. Repeating for each menu item.
+ 4.1 Hover over the menu item (it will turn blue). A cog will be shown, select it.
+ 4.2 Towards the Bottom you will see an entry for 'Icon'. On the right select the finger to select a new icon.
+ 4.3 Search for the icon you wish to use (below are some recommendations). Select the icon of choice. Ensure you set the size to Large (at the top of the popup). 
+ 4.4 When complete select 'Apply and Save'
+ 4.5 Repeat for any other menu items.
+
+Default menu items are:
+* Home - fa-home
+* Question - fa-question-circle
+* Calendar - fa-calendar-alt
+* Routes - fa-road
+* Articles - fa-list
+* Members - fa-walking
+* Login - fa-user
+* Twitter - fa-twitter
+
 ### Clear Caches / recompile template - to reset the system
 1. Select from the menu Extension > Templates > Styles again
 2. Select the one titled 'Hydrogen - Default'. This will default to the layout page. 
