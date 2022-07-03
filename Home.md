@@ -60,7 +60,7 @@ To ensure you have the latest icons available we need to ensure it uses the late
 5. On this page you should see a section covering the configuration of 'Font Awesome'. In this section change the version dropdown to 'Font Awesome 5 Free (Webfont / CSS)'
 6. Select 'Save Settings'. 
 
-### Configuring the Menu
+### Configuring the Menu Icons
 The use of icons on menus has changed between Gantry4 and Gantry5 as we no longer use RokNavMenu. As they will need to be manually replaced using the following steps.
 1. From the menu select Extensions > Templates > Styles (The screen will display a list of templates two of which will be for Gantry 5). 
 2. Select the one titled 'Hydrogen - Default'. This will default to the layout page. 
