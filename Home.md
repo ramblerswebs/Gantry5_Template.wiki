@@ -56,11 +56,11 @@ The use of icons on menus has changed between Gantry4 and Gantry5 as we no longe
 2. Select the one titled 'Hydrogen - Default'. This will default to the layout page. 
 3. On the top right select the button entitled 'Menu'. This will show the current configured menu.
 4. Repeating for each menu item.
- 4.1 Hover over the menu item (it will turn blue). A cog will be shown, select it.
- 4.2 Towards the Bottom you will see an entry for 'Icon'. On the right select the finger to select a new icon.
- 4.3 Search for the icon you wish to use (below are some recommendations). Select the icon of choice. Ensure you set the size to Large (at the top of the popup). 
- 4.4 When complete select 'Apply and Save'
- 4.5 Repeat for any other menu items.
+   1. Hover over the menu item (it will turn blue). A cog will be shown, select it.
+   1. Towards the Bottom you will see an entry for 'Icon'. On the right select the finger to select a new icon.
+   1. Search for the icon you wish to use (below are some recommendations). Select the icon of choice. Ensure you set the size to Large (at the top of the popup). 
+   1. When complete select 'Apply and Save'
+   1. Repeat for any other menu items.
 
 Default menu items are:
 * Home - fa-home
