@@ -2,9 +2,14 @@
 
 ## Pre-requisites
 Please install the following software
-* Gantry 5.5.14 (or higher)
-* Gantry Hydrogen Template
-* Ramblers Gantry 5 Template
+* Gantry 5 Component version 5.5.15 (or higher)
+* Gantry 5 Hydrogen Template version 5.5.15 (or higher)
+* Ramblers Gantry 5 Template (from this GitHub Area)
+
+Gantry Media can be downloaded from https://gantry.org/downloads. 
+NOTE: The version required is for Joomla (do not download for Grav or WordPress)
+
+The order of installation is as per above (Gantry 5 component first, followed by Hydrogen Template and finally the Ramblers Gantry 5 Template). 
 
 ## Configuration
 After installation the Gantry template needs to be customised for the Ramblers theme using the following steps.
