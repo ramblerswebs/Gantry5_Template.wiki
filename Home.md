@@ -11,6 +11,10 @@ NOTE: The version required is for Joomla 3.9+/4.0 (do not download for Grav or W
 
 The order of installation is as per above (Gantry 5 component first, followed by Hydrogen Template and finally the Ramblers Gantry 5 Template). 
 
+The Ramblers Gantry 5 Template should be installed using a URL link. Using the link below will ensure that further updated provided to the template will be made available using the Joomla Update System. As such please install this template using the following URL:
+
+https://github.com/ramblerswebs/updates/blob/master/updates/downloads/tpl_hydrogen_ramblers-1.0.14.zip
+
 ## Configuration
 After installation the Gantry template needs to be customised for the Ramblers theme using the following steps.
 
