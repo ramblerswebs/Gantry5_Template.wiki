@@ -13,7 +13,7 @@ The order of installation is as per above (Gantry 5 component first, followed by
 
 The Ramblers Gantry 5 Template should be installed using a URL link. The link below will ensures further updates provided to the template will be made available using the Joomla Update System. As such please use this link:
 
-https://raw.githubusercontent.com/ramblerswebs/updates/master/updates/downloads/Gantry5_Template-2.0.7.zip
+https://raw.githubusercontent.com/ramblerswebs/updates/master/updates/downloads/Gantry5_Template-2.0.8.zip
 
 ## Configuration
 After installation the Gantry template needs to be customised for the Ramblers theme using the following steps.
